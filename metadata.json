@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Supabase Language Learner",
+  "description": "An interactive application to learn English sentences with a word-by-word breakdown, including pronunciation and translation, with data managed through Supabase.",
+  "requestFramePermissions": []
+}
